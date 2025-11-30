@@ -1,4 +1,4 @@
-const Match = require("../../models/matchModel")
+const Match = require("../../models/MatchModel")
 const Tournament = require("../../models/tournamentModel")
 const User = require("../../models/userModel")
 
